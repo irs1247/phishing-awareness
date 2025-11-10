@@ -1,4 +1,4 @@
-# Phishing Awareness Training
+# Phishing Awareness 
 
 Corporate phishing awareness training deck and resources.
 
